@@ -19,7 +19,7 @@
   },
   "dependencies": {
     "@babel/core": "^7.24.9",
-    "@headlessui/react": "^2.1.2",
+    "@headlessui/react": "^2.2.10",
     "@mapbox/rehype-prism": "^0.9.0",
     "@radix-ui/react-popover": "^1.1.1",
     "@tailwindcss/typography": "^0.5.13",
