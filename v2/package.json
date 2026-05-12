@@ -1,0 +1,47 @@
+{
+	"name": "my-app",
+	"version": "0.1.0",
+	"author": "Nik Schaefer <nikkschaefer@gmail.com>",
+	"license": "MIT",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/NikSchaefer/"
+	},
+	"keywords": [
+		"NextJS"
+	],
+	"scripts": {
+		"dev": "next dev",
+		"build": "next build",
+		"start": "next start",
+		"clean": "npx prettier --write ."
+	},
+	"dependencies": {
+		"@babel/core": "^7.23.9",
+		"animejs": "^3.2.1",
+		"gray-matter": "^4.0.3",
+		"next": "14.1.0",
+		"next-mdx-remote": "^4.4.1",
+		"react": "18.2.0",
+		"react-dom": "18.2.0",
+		"react-icons": "^4.10.1",
+		"react-transition-group": "^4.4.5",
+		"scrollreveal": "^4.0.9",
+		"smooth-scroll": "^16.1.3",
+		"styled-components": "^6.1.8",
+		"typescript": "^5.3.3"
+	},
+	"devDependencies": {
+		"@babel/preset-typescript": "^7.21.5",
+		"@types/animejs": "^3.1.7",
+		"@types/babel__core": "^7.20.5",
+		"@types/node": "^20.12.2",
+		"@types/react": "^18.2.46",
+		"@types/react-transition-group": "^4.4.10",
+		"@types/styled-components": "^5.1.26",
+		"babel-plugin-styled-components": "^2.1.3",
+		"eslint": "^8.47.0",
+		"eslint-config-galex": "^4.4.2",
+		"prettier": "^3.2.5"
+	}
+}
